@@ -70,18 +70,10 @@
   "f0442a2d6775033f",
   "d6d7c98100205e79",
   "0331488ebcb41901",
-  "bf367e0ac21f8d3a"
+  "bf367e0ac21f8d3a",
+  "adb130866a5e2063"
  ],
  "queue": [
-  {
-   "id": "adb130866a5e2063",
-   "feed": "Science Daily",
-   "title": "The secret to building Moon bases may be hiding in emergency blankets",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261115085549.htm",
-   "blurb": "Scientists have turned the thin plastic used in emergency blankets into remarkably strong insulation that could help astronauts survive the Moon's extreme temperatures. Built from hundreds of stacked layers, the material withstands crushing pressure without losing its thermal protection, potentially paving the way for tougher, longer-lasting lunar habitats.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "b9c4b08fe3911841",
    "feed": "Science Daily",
@@ -243,8 +235,17 @@
    "blurb": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "8c87d0cafd31e33c",
+   "feed": "Science Daily",
+   "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "blurb": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 71,
- "refreshed": 1795864471.7966485
+ "sent_count": 72,
+ "refreshed": 1795893963.6964862
 }
