@@ -73,18 +73,10 @@
   "bf367e0ac21f8d3a",
   "adb130866a5e2063",
   "b9c4b08fe3911841",
-  "4c9896fc58b78250"
+  "4c9896fc58b78250",
+  "1f7371d321a7c10c"
  ],
  "queue": [
-  {
-   "id": "1f7371d321a7c10c",
-   "feed": "Science Daily",
-   "title": "Scientists turn Moon dust into LEGO-like bricks for future lunar bases",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm",
-   "blurb": "Scientists have found a way to 3D-print Moon dust into LEGO-like bricks, raising the possibility of building lunar bases using materials already on the Moon. The experimental blocks still need to be strengthened, but the technology could transform how humans construct permanent settlements beyond Earth.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "88875db0d172595c",
    "feed": "Science Daily",
@@ -246,8 +238,17 @@
    "blurb": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "086c38bcd379f36a",
+   "feed": "Science Daily",
+   "title": "For decades, scientists may have misunderstood how brain cells work",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
+   "blurb": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicated to specific functions, most respond to a wide variety of information in remarkably distinct ways.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 74,
- "refreshed": 1795951207.0461276
+ "sent_count": 75,
+ "refreshed": 1795981687.8709676
 }
