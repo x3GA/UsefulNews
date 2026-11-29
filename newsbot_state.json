@@ -72,18 +72,10 @@
   "0331488ebcb41901",
   "bf367e0ac21f8d3a",
   "adb130866a5e2063",
-  "b9c4b08fe3911841"
+  "b9c4b08fe3911841",
+  "4c9896fc58b78250"
  ],
  "queue": [
-  {
-   "id": "4c9896fc58b78250",
-   "feed": "Science Daily",
-   "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-   "blurb": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected. The instrument could soon reveal Mercury's hidden chemical secrets and transform our understanding of how the solar system's smallest planet formed.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "1f7371d321a7c10c",
    "feed": "Science Daily",
@@ -236,8 +228,26 @@
    "blurb": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "d90eb4ed5db55591",
+   "feed": "Science Daily",
+   "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "blurb": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+   "positive": false,
+   "score": 8.0
+  },
+  {
+   "id": "464fd8f43bdae316",
+   "feed": "Science Daily",
+   "title": "Why damaged nerves struggle to heal may come down to a single protein",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+   "blurb": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 73,
- "refreshed": 1795893963.6964862
+ "sent_count": 74,
+ "refreshed": 1795951207.0461276
 }
