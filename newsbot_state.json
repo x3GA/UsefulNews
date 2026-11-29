@@ -71,18 +71,10 @@
   "d6d7c98100205e79",
   "0331488ebcb41901",
   "bf367e0ac21f8d3a",
-  "adb130866a5e2063"
+  "adb130866a5e2063",
+  "b9c4b08fe3911841"
  ],
  "queue": [
-  {
-   "id": "b9c4b08fe3911841",
-   "feed": "Science Daily",
-   "title": "CERN scientists finally find evidence of a particle decay so rare it took 40 years to detect",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm",
-   "blurb": "Scientists at CERN have found the first evidence of an incredibly rare particle decay after more than 40 years of searching, detecting a process expected to occur just once in every 10 billion beauty particles. The breakthrough could help physicists explore a mysterious microscopic realm where unknown particles and forces may be hiding.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "4c9896fc58b78250",
    "feed": "Science Daily",
@@ -246,6 +238,6 @@
    "score": 8.0
   }
  ],
- "sent_count": 72,
+ "sent_count": 73,
  "refreshed": 1795893963.6964862
 }
