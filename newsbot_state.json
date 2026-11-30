@@ -74,18 +74,10 @@
   "adb130866a5e2063",
   "b9c4b08fe3911841",
   "4c9896fc58b78250",
-  "1f7371d321a7c10c"
+  "1f7371d321a7c10c",
+  "88875db0d172595c"
  ],
  "queue": [
-  {
-   "id": "88875db0d172595c",
-   "feed": "Science Daily",
-   "title": "A giant star swallowed another star. James Webb reveals the aftermath",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075556.htm",
-   "blurb": "Astronomers have witnessed a spectacular cosmic collision in the Andromeda galaxy, where a small star spiraled into a giant star 18,000 times brighter than the Sun, triggering a violent eruption. NASA’s James Webb Space Telescope captured the aftermath just 47 days later, revealing new details about how two stars can merge into one.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "804442f2150583d9",
    "feed": "MIT Technology Review",
@@ -249,6 +241,6 @@
    "score": 7.0
   }
  ],
- "sent_count": 75,
+ "sent_count": 76,
  "refreshed": 1795981687.8709676
 }
