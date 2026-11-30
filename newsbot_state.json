@@ -75,18 +75,10 @@
   "b9c4b08fe3911841",
   "4c9896fc58b78250",
   "1f7371d321a7c10c",
-  "88875db0d172595c"
+  "88875db0d172595c",
+  "804442f2150583d9"
  ],
  "queue": [
-  {
-   "id": "804442f2150583d9",
-   "feed": "MIT Technology Review",
-   "title": "The most misunderstood graph in AI just got a major update",
-   "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-   "blurb": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely…",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "85eb88373637178d",
    "feed": "Science Daily",
@@ -239,8 +231,26 @@
    "blurb": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicated to specific functions, most respond to a wide variety of information in remarkably distinct ways.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "74660c33b3c2c263",
+   "feed": "Science Daily",
+   "title": "This bullet-stopping metal foam could make cars dramatically safer",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+   "blurb": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "66740861c05cca0e",
+   "feed": "Science Daily",
+   "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+   "blurb": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 76,
- "refreshed": 1795981687.8709676
+ "sent_count": 77,
+ "refreshed": 1796042797.3044126
 }
