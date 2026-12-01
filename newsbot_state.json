@@ -76,18 +76,10 @@
   "4c9896fc58b78250",
   "1f7371d321a7c10c",
   "88875db0d172595c",
-  "804442f2150583d9"
+  "804442f2150583d9",
+  "85eb88373637178d"
  ],
  "queue": [
-  {
-   "id": "85eb88373637178d",
-   "feed": "Science Daily",
-   "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
-   "blurb": "Astronomers have traced mysterious gas clouds near the Milky Way's central supermassive black hole to a massive pair of stars whose colliding winds appear to create dense clumps of material. These clouds may eventually feed the black hole, revealing a surprising connection between stellar activity and the growth of cosmic giants.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "93aa0cf86ec7e164",
    "feed": "Science Daily",
@@ -249,8 +241,17 @@
    "blurb": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "d93028d37ad75eef",
+   "feed": "MIT Technology Review",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 77,
- "refreshed": 1796042797.3044126
+ "sent_count": 78,
+ "refreshed": 1796102529.6363792
 }
