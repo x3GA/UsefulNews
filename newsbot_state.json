@@ -77,18 +77,10 @@
   "1f7371d321a7c10c",
   "88875db0d172595c",
   "804442f2150583d9",
-  "85eb88373637178d"
+  "85eb88373637178d",
+  "93aa0cf86ec7e164"
  ],
  "queue": [
-  {
-   "id": "93aa0cf86ec7e164",
-   "feed": "Science Daily",
-   "title": "Something strange is living beneath the skin of deep-sea pigs",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261118065512.htm",
-   "blurb": "Scientists have discovered a strange bacterium hiding beneath the skin of deep-sea creatures known as sea pigs, revealing an unexpected biological partnership. The microbe has an unusually tiny genome, yet more than a quarter of its DNA is devoted to making surface proteins, some of them exceptionally large. Researchers suspect it depends heavily on its host for survival, but what the sea pigs gain in return remains a mystery.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "4829fda5229d22d9",
    "feed": "Science Daily",
@@ -250,8 +242,17 @@
    "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "bf105b925c064346",
+   "feed": "Science Daily",
+   "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "blurb": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 78,
- "refreshed": 1796102529.6363792
+ "sent_count": 79,
+ "refreshed": 1796172737.0719733
 }
