@@ -78,18 +78,10 @@
   "88875db0d172595c",
   "804442f2150583d9",
   "85eb88373637178d",
-  "93aa0cf86ec7e164"
+  "93aa0cf86ec7e164",
+  "4829fda5229d22d9"
  ],
  "queue": [
-  {
-   "id": "4829fda5229d22d9",
-   "feed": "Science Daily",
-   "title": "DNA’s secret sunscreen may have helped life survive on early Earth",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
-   "blurb": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary mystery and reveal how life endured the harsh conditions of our planet's earliest days.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "2f795dcf53346c87",
    "feed": "Science Daily",
@@ -251,8 +243,17 @@
    "blurb": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "0db703b01074fb07",
+   "feed": "Science Daily",
+   "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "blurb": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 79,
- "refreshed": 1796172737.0719733
+ "sent_count": 80,
+ "refreshed": 1796261161.0464551
 }
