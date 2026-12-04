@@ -79,18 +79,10 @@
   "804442f2150583d9",
   "85eb88373637178d",
   "93aa0cf86ec7e164",
-  "4829fda5229d22d9"
+  "4829fda5229d22d9",
+  "2f795dcf53346c87"
  ],
  "queue": [
-  {
-   "id": "2f795dcf53346c87",
-   "feed": "Science Daily",
-   "title": "Einstein’s relativity just upended a fundamental rule of chemistry",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm",
-   "blurb": "A surprising discovery at Brown University is challenging one of chemistry's most fundamental textbook explanations. Researchers found direct evidence that Einstein's theory of relativity changes how heavy atoms form triple bonds, causing normally distinct types of chemical bonds to blend together. The breakthrough confirms a decades-old prediction and suggests that traditional chemistry rules don't fully apply to heavy elements such as bismuth.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "f025afeb57c9c064",
    "feed": "Science Daily",
@@ -252,8 +244,17 @@
    "blurb": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "34e06c655db5e2d8",
+   "feed": "Science Daily",
+   "title": "Lab-grown human embryo models have a surprising problem",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+   "blurb": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 80,
- "refreshed": 1796261161.0464551
+ "sent_count": 81,
+ "refreshed": 1796356082.1863773
 }
