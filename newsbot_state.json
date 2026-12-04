@@ -81,18 +81,10 @@
   "93aa0cf86ec7e164",
   "4829fda5229d22d9",
   "2f795dcf53346c87",
-  "f025afeb57c9c064"
+  "f025afeb57c9c064",
+  "082cb587f7e85ce9"
  ],
  "queue": [
-  {
-   "id": "082cb587f7e85ce9",
-   "feed": "Science Daily",
-   "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-   "blurb": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain function without removing Alzheimer’s-associated plaques, suggesting a completely different way to combat cognitive decline.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "16dfb72df17ef0a4",
    "feed": "Science Daily",
@@ -254,8 +246,17 @@
    "blurb": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "81bc99e15c77e730",
+   "feed": "Science Daily",
+   "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+   "blurb": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 82,
- "refreshed": 1796393411.2928061
+ "sent_count": 83,
+ "refreshed": 1796422567.2503884
 }
