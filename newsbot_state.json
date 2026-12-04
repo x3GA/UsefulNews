@@ -80,18 +80,10 @@
   "85eb88373637178d",
   "93aa0cf86ec7e164",
   "4829fda5229d22d9",
-  "2f795dcf53346c87"
+  "2f795dcf53346c87",
+  "f025afeb57c9c064"
  ],
  "queue": [
-  {
-   "id": "f025afeb57c9c064",
-   "feed": "Science Daily",
-   "title": "A 50-year-old theory about evolution may have been wrong all along",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261119194538.htm",
-   "blurb": "A decades-old theory suggesting that evolution protects its most important genes from mutations has been dealt a major blow. An extensive new analysis of mutations in bacteria and yeast found no evidence that essential genes mutate less frequently than other genes. Researchers say earlier studies may have been misled by harmful mutations that disappeared through natural selection before scientists could detect them.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "082cb587f7e85ce9",
    "feed": "Science Daily",
@@ -253,8 +245,17 @@
    "blurb": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "e44cd33d347d483c",
+   "feed": "Science Daily",
+   "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+   "blurb": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 81,
- "refreshed": 1796356082.1863773
+ "sent_count": 82,
+ "refreshed": 1796393411.2928061
 }
