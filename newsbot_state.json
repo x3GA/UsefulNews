@@ -83,18 +83,10 @@
   "2f795dcf53346c87",
   "f025afeb57c9c064",
   "082cb587f7e85ce9",
-  "16dfb72df17ef0a4"
+  "16dfb72df17ef0a4",
+  "d9e86a5d1c27ada1"
  ],
  "queue": [
-  {
-   "id": "d9e86a5d1c27ada1",
-   "feed": "Science Daily",
-   "title": "Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm",
-   "blurb": "Scientists studying ancient rocks from the Moon’s far side have uncovered surprising evidence that challenges decades of thinking about the Solar System’s violent past. Instead of a single catastrophic bombardment, asteroid impacts appear to have declined gradually over billions of years, revealing new clues about Earth's early evolution and the origins of life.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "0ffa5dedcdea3287",
    "feed": "MIT Technology Review",
@@ -256,8 +248,17 @@
    "blurb": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "144d751fb6b75f12",
+   "feed": "Science Daily",
+   "title": "A star exploded nearly 850 years ago but somehow survived",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+   "blurb": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 84,
- "refreshed": 1796469870.9087753
+ "sent_count": 85,
+ "refreshed": 1796499857.1123388
 }
