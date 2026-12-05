@@ -82,18 +82,10 @@
   "4829fda5229d22d9",
   "2f795dcf53346c87",
   "f025afeb57c9c064",
-  "082cb587f7e85ce9"
+  "082cb587f7e85ce9",
+  "16dfb72df17ef0a4"
  ],
  "queue": [
-  {
-   "id": "16dfb72df17ef0a4",
-   "feed": "Science Daily",
-   "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-   "blurb": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter. Team will conduct most precise comparison yet between matter and antimatter. Any difference between the electron and positron could expose cracks in the Standard Model of particle physics.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "d9e86a5d1c27ada1",
    "feed": "Science Daily",
@@ -255,8 +247,17 @@
    "blurb": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "6129c5d019542e93",
+   "feed": "Science Daily",
+   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+   "blurb": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 83,
- "refreshed": 1796422567.2503884
+ "sent_count": 84,
+ "refreshed": 1796469870.9087753
 }
