@@ -85,18 +85,10 @@
   "082cb587f7e85ce9",
   "16dfb72df17ef0a4",
   "d9e86a5d1c27ada1",
-  "0ffa5dedcdea3287"
+  "0ffa5dedcdea3287",
+  "34e52cea82e08209"
  ],
  "queue": [
-  {
-   "id": "34e52cea82e08209",
-   "feed": "Science Daily",
-   "title": "This 345-million-year-old fossil had scientists fooled for decades",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-   "blurb": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rather than an early reptile. The discovery suggests that several adaptations associated with life on land actually evolved in animals still dependent on water.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "dcbee2fc29c24656",
    "feed": "Science Daily",
@@ -249,8 +241,26 @@
    "blurb": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "fd07df3c77a195e0",
+   "feed": "Science Daily",
+   "title": "An extinct human species survived where scientists thought it couldn’t",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+   "blurb": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "ec9194669bd690a3",
+   "feed": "Science Daily",
+   "title": "New drug burns fat even on a diet packed with fat and sugar",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "blurb": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 86,
- "refreshed": 1796499857.1123388
+ "sent_count": 87,
+ "refreshed": 1796555722.195568
 }
