@@ -84,18 +84,10 @@
   "f025afeb57c9c064",
   "082cb587f7e85ce9",
   "16dfb72df17ef0a4",
-  "d9e86a5d1c27ada1"
+  "d9e86a5d1c27ada1",
+  "0ffa5dedcdea3287"
  ],
  "queue": [
-  {
-   "id": "0ffa5dedcdea3287",
-   "feed": "MIT Technology Review",
-   "title": "The next generation of bionic hands is here—and they can feel",
-   "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-   "blurb": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "34e52cea82e08209",
    "feed": "Science Daily",
@@ -259,6 +251,6 @@
    "score": 8.0
   }
  ],
- "sent_count": 85,
+ "sent_count": 86,
  "refreshed": 1796499857.1123388
 }
