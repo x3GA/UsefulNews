@@ -88,18 +88,10 @@
   "0ffa5dedcdea3287",
   "34e52cea82e08209",
   "dcbee2fc29c24656",
-  "48e6eb0f71e2b879"
+  "48e6eb0f71e2b879",
+  "286b8fcfed2604ec"
  ],
  "queue": [
-  {
-   "id": "286b8fcfed2604ec",
-   "feed": "Science Daily",
-   "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-   "blurb": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "8c87d0cafd31e33c",
    "feed": "Science Daily",
@@ -252,8 +244,26 @@
    "blurb": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for multiple types of cancer.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "e83551748f6d83bc",
+   "feed": "Science Daily",
+   "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+   "blurb": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously treated patients and was generally well tolerated, although larger clinical trials are needed.",
+   "positive": false,
+   "score": 8.0
+  },
+  {
+   "id": "704283a02e0fa42f",
+   "feed": "Science Daily",
+   "title": "Stretching diamonds unlocks a hidden quantum power",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+   "blurb": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 89,
- "refreshed": 1796586277.4717183
+ "sent_count": 90,
+ "refreshed": 1796646579.7220576
 }
