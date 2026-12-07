@@ -87,18 +87,10 @@
   "d9e86a5d1c27ada1",
   "0ffa5dedcdea3287",
   "34e52cea82e08209",
-  "dcbee2fc29c24656"
+  "dcbee2fc29c24656",
+  "48e6eb0f71e2b879"
  ],
  "queue": [
-  {
-   "id": "48e6eb0f71e2b879",
-   "feed": "Science Daily",
-   "title": "Physicists just sent an unblockable message through a brick wall using gravity",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-   "blurb": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny changes in gravitational pull. Unlike Wi-Fi or radio signals, gravity passes through ordinary barriers without being blocked, offering a potentially revolutionary way to communicate.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "286b8fcfed2604ec",
    "feed": "Science Daily",
@@ -262,6 +254,6 @@
    "score": 8.0
   }
  ],
- "sent_count": 88,
+ "sent_count": 89,
  "refreshed": 1796586277.4717183
 }
