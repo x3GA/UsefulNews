@@ -89,18 +89,10 @@
   "34e52cea82e08209",
   "dcbee2fc29c24656",
   "48e6eb0f71e2b879",
-  "286b8fcfed2604ec"
+  "286b8fcfed2604ec",
+  "8c87d0cafd31e33c"
  ],
  "queue": [
-  {
-   "id": "8c87d0cafd31e33c",
-   "feed": "Science Daily",
-   "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-   "blurb": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "d90eb4ed5db55591",
    "feed": "Science Daily",
@@ -262,8 +254,17 @@
    "blurb": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "20dd245decf063a0",
+   "feed": "Science Daily",
+   "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+   "blurb": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 90,
- "refreshed": 1796646579.7220576
+ "sent_count": 91,
+ "refreshed": 1796702132.2527757
 }
