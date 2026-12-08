@@ -90,18 +90,10 @@
   "dcbee2fc29c24656",
   "48e6eb0f71e2b879",
   "286b8fcfed2604ec",
-  "8c87d0cafd31e33c"
+  "8c87d0cafd31e33c",
+  "d90eb4ed5db55591"
  ],
  "queue": [
-  {
-   "id": "d90eb4ed5db55591",
-   "feed": "Science Daily",
-   "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-   "blurb": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "464fd8f43bdae316",
    "feed": "Science Daily",
@@ -263,8 +255,17 @@
    "blurb": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "f6a6aea44d093370",
+   "feed": "MIT Technology Review",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "blurb": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 91,
- "refreshed": 1796702132.2527757
+ "sent_count": 92,
+ "refreshed": 1796751071.8111467
 }
