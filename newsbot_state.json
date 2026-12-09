@@ -92,18 +92,10 @@
   "286b8fcfed2604ec",
   "8c87d0cafd31e33c",
   "d90eb4ed5db55591",
-  "464fd8f43bdae316"
+  "464fd8f43bdae316",
+  "086c38bcd379f36a"
  ],
  "queue": [
-  {
-   "id": "086c38bcd379f36a",
-   "feed": "Science Daily",
-   "title": "For decades, scientists may have misunderstood how brain cells work",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-   "blurb": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicated to specific functions, most respond to a wide variety of information in remarkably distinct ways.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "74660c33b3c2c263",
    "feed": "Science Daily",
@@ -265,8 +257,17 @@
    "blurb": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "ab9ae5118231fb1e",
+   "feed": "Science Daily",
+   "title": "Your brain has a hidden filter that helps decide which memories to keep",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+   "blurb": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 93,
- "refreshed": 1796790570.2027926
+ "sent_count": 94,
+ "refreshed": 1796845743.079713
 }
