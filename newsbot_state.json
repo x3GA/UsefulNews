@@ -91,18 +91,10 @@
   "48e6eb0f71e2b879",
   "286b8fcfed2604ec",
   "8c87d0cafd31e33c",
-  "d90eb4ed5db55591"
+  "d90eb4ed5db55591",
+  "464fd8f43bdae316"
  ],
  "queue": [
-  {
-   "id": "464fd8f43bdae316",
-   "feed": "Science Daily",
-   "title": "Why damaged nerves struggle to heal may come down to a single protein",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-   "blurb": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "086c38bcd379f36a",
    "feed": "Science Daily",
@@ -264,8 +256,17 @@
    "blurb": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "f20750b616429a72",
+   "feed": "Science Daily",
+   "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "blurb": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 92,
- "refreshed": 1796751071.8111467
+ "sent_count": 93,
+ "refreshed": 1796790570.2027926
 }
