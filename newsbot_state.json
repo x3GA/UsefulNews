@@ -93,18 +93,10 @@
   "8c87d0cafd31e33c",
   "d90eb4ed5db55591",
   "464fd8f43bdae316",
-  "086c38bcd379f36a"
+  "086c38bcd379f36a",
+  "74660c33b3c2c263"
  ],
  "queue": [
-  {
-   "id": "74660c33b3c2c263",
-   "feed": "Science Daily",
-   "title": "This bullet-stopping metal foam could make cars dramatically safer",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-   "blurb": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "66740861c05cca0e",
    "feed": "Science Daily",
@@ -266,8 +258,17 @@
    "blurb": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "2ba9cc3836c937fe",
+   "feed": "The Works in Progress Newsletter",
+   "title": "How the world wiped out smallpox for under two billion dollars",
+   "link": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
+   "blurb": "Eradicating smallpox cost the price of a dozen miles of highway. But it almost didn’t happen at all.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 94,
- "refreshed": 1796845743.079713
+ "sent_count": 95,
+ "refreshed": 1796892067.4553742
 }
