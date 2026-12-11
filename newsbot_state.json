@@ -94,18 +94,10 @@
   "d90eb4ed5db55591",
   "464fd8f43bdae316",
   "086c38bcd379f36a",
-  "74660c33b3c2c263"
+  "74660c33b3c2c263",
+  "66740861c05cca0e"
  ],
  "queue": [
-  {
-   "id": "66740861c05cca0e",
-   "feed": "Science Daily",
-   "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-   "blurb": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "d93028d37ad75eef",
    "feed": "MIT Technology Review",
@@ -267,8 +259,17 @@
    "blurb": "Eradicating smallpox cost the price of a dozen miles of highway. But it almost didn’t happen at all.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "5e309e35a57a486d",
+   "feed": "Science Daily",
+   "title": "Astronomers discover the first known “disappearing planet”",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+   "blurb": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 95,
- "refreshed": 1796892067.4553742
+ "sent_count": 96,
+ "refreshed": 1796955239.063437
 }
