@@ -95,18 +95,10 @@
   "464fd8f43bdae316",
   "086c38bcd379f36a",
   "74660c33b3c2c263",
-  "66740861c05cca0e"
+  "66740861c05cca0e",
+  "d93028d37ad75eef"
  ],
  "queue": [
-  {
-   "id": "d93028d37ad75eef",
-   "feed": "MIT Technology Review",
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "bf105b925c064346",
    "feed": "Science Daily",
@@ -268,8 +260,17 @@
    "blurb": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "ea196ac39a585f91",
+   "feed": "Science Daily",
+   "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+   "blurb": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 96,
- "refreshed": 1796955239.063437
+ "sent_count": 97,
+ "refreshed": 1797015319.7166774
 }
