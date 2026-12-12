@@ -96,18 +96,10 @@
   "086c38bcd379f36a",
   "74660c33b3c2c263",
   "66740861c05cca0e",
-  "d93028d37ad75eef"
+  "d93028d37ad75eef",
+  "bf105b925c064346"
  ],
  "queue": [
-  {
-   "id": "bf105b925c064346",
-   "feed": "Science Daily",
-   "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-   "blurb": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "0db703b01074fb07",
    "feed": "Science Daily",
@@ -269,8 +261,17 @@
    "blurb": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "a828fe881e216c46",
+   "feed": "Science Daily",
+   "title": "Saturn’s icy moon may be making alien life easier to find",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+   "blurb": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 97,
- "refreshed": 1797015319.7166774
+ "sent_count": 98,
+ "refreshed": 1797070976.9361355
 }
