@@ -97,18 +97,10 @@
   "74660c33b3c2c263",
   "66740861c05cca0e",
   "d93028d37ad75eef",
-  "bf105b925c064346"
+  "bf105b925c064346",
+  "0db703b01074fb07"
  ],
  "queue": [
-  {
-   "id": "0db703b01074fb07",
-   "feed": "Science Daily",
-   "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-   "blurb": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "34e06c655db5e2d8",
    "feed": "Science Daily",
@@ -270,8 +262,17 @@
    "blurb": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "2fc80589fd409c12",
+   "feed": "Science Daily",
+   "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+   "blurb": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 98,
- "refreshed": 1797070976.9361355
+ "sent_count": 99,
+ "refreshed": 1797133263.9017742
 }
