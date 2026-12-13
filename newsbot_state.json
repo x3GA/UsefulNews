@@ -98,18 +98,10 @@
   "66740861c05cca0e",
   "d93028d37ad75eef",
   "bf105b925c064346",
-  "0db703b01074fb07"
+  "0db703b01074fb07",
+  "34e06c655db5e2d8"
  ],
  "queue": [
-  {
-   "id": "34e06c655db5e2d8",
-   "feed": "Science Daily",
-   "title": "Lab-grown human embryo models have a surprising problem",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-   "blurb": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest stages of human life.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "e44cd33d347d483c",
    "feed": "Science Daily",
@@ -271,8 +263,17 @@
    "blurb": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "41b5248342affc14",
+   "feed": "Science Daily",
+   "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+   "blurb": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 99,
- "refreshed": 1797133263.9017742
+ "sent_count": 100,
+ "refreshed": 1797194627.5921328
 }
