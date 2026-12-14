@@ -99,18 +99,10 @@
   "d93028d37ad75eef",
   "bf105b925c064346",
   "0db703b01074fb07",
-  "34e06c655db5e2d8"
+  "34e06c655db5e2d8",
+  "e44cd33d347d483c"
  ],
  "queue": [
-  {
-   "id": "e44cd33d347d483c",
-   "feed": "Science Daily",
-   "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-   "blurb": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread of cracks, allowing it to deform rather than suddenly shatter.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "81bc99e15c77e730",
    "feed": "Science Daily",
@@ -272,8 +264,17 @@
    "blurb": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "615ebd96dfc0f717",
+   "feed": "Science Daily",
+   "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+   "blurb": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 100,
- "refreshed": 1797194627.5921328
+ "sent_count": 101,
+ "refreshed": 1797272295.2406285
 }
