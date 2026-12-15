@@ -100,18 +100,10 @@
   "bf105b925c064346",
   "0db703b01074fb07",
   "34e06c655db5e2d8",
-  "e44cd33d347d483c"
+  "e44cd33d347d483c",
+  "81bc99e15c77e730"
  ],
  "queue": [
-  {
-   "id": "81bc99e15c77e730",
-   "feed": "Science Daily",
-   "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-   "blurb": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "6129c5d019542e93",
    "feed": "Science Daily",
@@ -273,8 +265,17 @@
    "blurb": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "9fba0a342f7a26d8",
+   "feed": "Science Daily",
+   "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+   "blurb": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 101,
- "refreshed": 1797272295.2406285
+ "sent_count": 102,
+ "refreshed": 1797346416.5605724
 }
