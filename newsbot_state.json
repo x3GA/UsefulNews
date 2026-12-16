@@ -102,18 +102,10 @@
   "34e06c655db5e2d8",
   "e44cd33d347d483c",
   "81bc99e15c77e730",
-  "6129c5d019542e93"
+  "6129c5d019542e93",
+  "144d751fb6b75f12"
  ],
  "queue": [
-  {
-   "id": "144d751fb6b75f12",
-   "feed": "Science Daily",
-   "title": "A star exploded nearly 850 years ago but somehow survived",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-   "blurb": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "fd07df3c77a195e0",
    "feed": "Science Daily",
@@ -275,8 +267,17 @@
    "blurb": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "416c45f61a5225fd",
+   "feed": "Science Daily",
+   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "blurb": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 103,
- "refreshed": 1797405323.9571772
+ "sent_count": 104,
+ "refreshed": 1797448450.698512
 }
