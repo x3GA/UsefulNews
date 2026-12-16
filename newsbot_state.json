@@ -101,18 +101,10 @@
   "0db703b01074fb07",
   "34e06c655db5e2d8",
   "e44cd33d347d483c",
-  "81bc99e15c77e730"
+  "81bc99e15c77e730",
+  "6129c5d019542e93"
  ],
  "queue": [
-  {
-   "id": "6129c5d019542e93",
-   "feed": "Science Daily",
-   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-   "blurb": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "144d751fb6b75f12",
    "feed": "Science Daily",
@@ -274,8 +266,17 @@
    "blurb": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "5ce6b624df291c96",
+   "feed": "Science Daily",
+   "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+   "blurb": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 102,
- "refreshed": 1797346416.5605724
+ "sent_count": 103,
+ "refreshed": 1797405323.9571772
 }
