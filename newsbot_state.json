@@ -105,18 +105,10 @@
   "6129c5d019542e93",
   "144d751fb6b75f12",
   "fd07df3c77a195e0",
-  "ec9194669bd690a3"
+  "ec9194669bd690a3",
+  "6c8d8f380d5e8d64"
  ],
  "queue": [
-  {
-   "id": "6c8d8f380d5e8d64",
-   "feed": "Science Daily",
-   "title": "One in five cancers may share the same hidden weakness",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-   "blurb": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing the protein reversed these harmful effects in animal models. The discovery could open the door to new treatments for multiple types of cancer.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "e83551748f6d83bc",
    "feed": "Science Daily",
@@ -278,8 +270,17 @@
    "blurb": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "b520a24ca34e9ae9",
+   "feed": "Science Daily",
+   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "blurb": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 106,
- "refreshed": 1797498439.298702
+ "sent_count": 107,
+ "refreshed": 1797528593.0155282
 }
