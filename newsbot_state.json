@@ -103,18 +103,10 @@
   "e44cd33d347d483c",
   "81bc99e15c77e730",
   "6129c5d019542e93",
-  "144d751fb6b75f12"
+  "144d751fb6b75f12",
+  "fd07df3c77a195e0"
  ],
  "queue": [
-  {
-   "id": "fd07df3c77a195e0",
-   "feed": "Science Daily",
-   "title": "An extinct human species survived where scientists thought it couldn’t",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-   "blurb": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "ec9194669bd690a3",
    "feed": "Science Daily",
@@ -276,8 +268,17 @@
    "blurb": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "4ab73114023f986a",
+   "feed": "Science Daily",
+   "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+   "blurb": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 104,
- "refreshed": 1797448450.698512
+ "sent_count": 105,
+ "refreshed": 1797470072.9963882
 }
