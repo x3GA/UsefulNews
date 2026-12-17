@@ -104,18 +104,10 @@
   "81bc99e15c77e730",
   "6129c5d019542e93",
   "144d751fb6b75f12",
-  "fd07df3c77a195e0"
+  "fd07df3c77a195e0",
+  "ec9194669bd690a3"
  ],
  "queue": [
-  {
-   "id": "ec9194669bd690a3",
-   "feed": "Science Daily",
-   "title": "New drug burns fat even on a diet packed with fat and sugar",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-   "blurb": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "6c8d8f380d5e8d64",
    "feed": "Science Daily",
@@ -277,8 +269,17 @@
    "blurb": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "c06be567955a4df9",
+   "feed": "Science Daily",
+   "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+   "blurb": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 105,
- "refreshed": 1797470072.9963882
+ "sent_count": 106,
+ "refreshed": 1797498439.298702
 }
