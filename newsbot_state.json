@@ -106,18 +106,10 @@
   "144d751fb6b75f12",
   "fd07df3c77a195e0",
   "ec9194669bd690a3",
-  "6c8d8f380d5e8d64"
+  "6c8d8f380d5e8d64",
+  "e83551748f6d83bc"
  ],
  "queue": [
-  {
-   "id": "e83551748f6d83bc",
-   "feed": "Science Daily",
-   "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-   "blurb": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously treated patients and was generally well tolerated, although larger clinical trials are needed.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "704283a02e0fa42f",
    "feed": "Science Daily",
@@ -281,6 +273,6 @@
    "score": 8.0
   }
  ],
- "sent_count": 107,
+ "sent_count": 108,
  "refreshed": 1797528593.0155282
 }
