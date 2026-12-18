@@ -108,18 +108,10 @@
   "ec9194669bd690a3",
   "6c8d8f380d5e8d64",
   "e83551748f6d83bc",
-  "704283a02e0fa42f"
+  "704283a02e0fa42f",
+  "20dd245decf063a0"
  ],
  "queue": [
-  {
-   "id": "20dd245decf063a0",
-   "feed": "Science Daily",
-   "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-   "blurb": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "f6a6aea44d093370",
    "feed": "MIT Technology Review",
@@ -281,8 +273,17 @@
    "blurb": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "4349a8f51f505cf2",
+   "feed": "Science Daily",
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "blurb": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 109,
- "refreshed": 1797584509.641158
+ "sent_count": 110,
+ "refreshed": 1797614003.935743
 }
