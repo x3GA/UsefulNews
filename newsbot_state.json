@@ -107,18 +107,10 @@
   "fd07df3c77a195e0",
   "ec9194669bd690a3",
   "6c8d8f380d5e8d64",
-  "e83551748f6d83bc"
+  "e83551748f6d83bc",
+  "704283a02e0fa42f"
  ],
  "queue": [
-  {
-   "id": "704283a02e0fa42f",
-   "feed": "Science Daily",
-   "title": "Stretching diamonds unlocks a hidden quantum power",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-   "blurb": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "20dd245decf063a0",
    "feed": "Science Daily",
@@ -271,8 +263,26 @@
    "blurb": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "256b76e9a4fd5be5",
+   "feed": "Science Daily",
+   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+   "blurb": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+   "positive": false,
+   "score": 8.0
+  },
+  {
+   "id": "3cc2202b044e2cea",
+   "feed": "Science Daily",
+   "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+   "blurb": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 108,
- "refreshed": 1797528593.0155282
+ "sent_count": 109,
+ "refreshed": 1797584509.641158
 }
