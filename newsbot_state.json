@@ -109,18 +109,10 @@
   "6c8d8f380d5e8d64",
   "e83551748f6d83bc",
   "704283a02e0fa42f",
-  "20dd245decf063a0"
+  "20dd245decf063a0",
+  "f6a6aea44d093370"
  ],
  "queue": [
-  {
-   "id": "f6a6aea44d093370",
-   "feed": "MIT Technology Review",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "blurb": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "f20750b616429a72",
    "feed": "Science Daily",
@@ -282,8 +274,17 @@
    "blurb": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "fdf766723054a18e",
+   "feed": "Science Daily",
+   "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+   "blurb": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 110,
- "refreshed": 1797614003.935743
+ "sent_count": 111,
+ "refreshed": 1797635769.4322698
 }
