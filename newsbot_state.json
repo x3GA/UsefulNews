@@ -111,18 +111,10 @@
   "704283a02e0fa42f",
   "20dd245decf063a0",
   "f6a6aea44d093370",
-  "f20750b616429a72"
+  "f20750b616429a72",
+  "ab9ae5118231fb1e"
  ],
  "queue": [
-  {
-   "id": "ab9ae5118231fb1e",
-   "feed": "Science Daily",
-   "title": "Your brain has a hidden filter that helps decide which memories to keep",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-   "blurb": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "2ba9cc3836c937fe",
    "feed": "The Works in Progress Newsletter",
@@ -284,8 +276,17 @@
    "blurb": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "ae2ead4d76a30dd0",
+   "feed": "Science Daily",
+   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "blurb": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 112,
- "refreshed": 1797670199.9474642
+ "sent_count": 113,
+ "refreshed": 1797691807.6113877
 }
