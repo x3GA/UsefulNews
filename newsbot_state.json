@@ -112,18 +112,10 @@
   "20dd245decf063a0",
   "f6a6aea44d093370",
   "f20750b616429a72",
-  "ab9ae5118231fb1e"
+  "ab9ae5118231fb1e",
+  "2ba9cc3836c937fe"
  ],
  "queue": [
-  {
-   "id": "2ba9cc3836c937fe",
-   "feed": "The Works in Progress Newsletter",
-   "title": "How the world wiped out smallpox for under two billion dollars",
-   "link": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox",
-   "blurb": "Eradicating smallpox cost the price of a dozen miles of highway. But it almost didn’t happen at all.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "5e309e35a57a486d",
    "feed": "Science Daily",
@@ -287,6 +279,6 @@
    "score": 6.0
   }
  ],
- "sent_count": 113,
+ "sent_count": 114,
  "refreshed": 1797691807.6113877
 }
