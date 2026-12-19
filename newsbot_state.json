@@ -110,18 +110,10 @@
   "e83551748f6d83bc",
   "704283a02e0fa42f",
   "20dd245decf063a0",
-  "f6a6aea44d093370"
+  "f6a6aea44d093370",
+  "f20750b616429a72"
  ],
  "queue": [
-  {
-   "id": "f20750b616429a72",
-   "feed": "Science Daily",
-   "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-   "blurb": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "ab9ae5118231fb1e",
    "feed": "Science Daily",
@@ -283,8 +275,17 @@
    "blurb": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "a04ae13b838eae03",
+   "feed": "Science Daily",
+   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "blurb": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 111,
- "refreshed": 1797635769.4322698
+ "sent_count": 112,
+ "refreshed": 1797670199.9474642
 }
