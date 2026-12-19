@@ -113,18 +113,10 @@
   "f6a6aea44d093370",
   "f20750b616429a72",
   "ab9ae5118231fb1e",
-  "2ba9cc3836c937fe"
+  "2ba9cc3836c937fe",
+  "5e309e35a57a486d"
  ],
  "queue": [
-  {
-   "id": "5e309e35a57a486d",
-   "feed": "Science Daily",
-   "title": "Astronomers discover the first known “disappearing planet”",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-   "blurb": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "ea196ac39a585f91",
    "feed": "Science Daily",
@@ -277,8 +269,26 @@
    "blurb": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "b3c539a98946a23f",
+   "feed": "Science Daily",
+   "title": "Diamonds aren’t forever at eight times the speed of sound",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+   "blurb": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "78760fa9c9f9e38c",
+   "feed": "Science Daily",
+   "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "blurb": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 114,
- "refreshed": 1797691807.6113877
+ "sent_count": 115,
+ "refreshed": 1797720115.2823212
 }
