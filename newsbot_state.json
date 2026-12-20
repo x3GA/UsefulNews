@@ -116,18 +116,10 @@
   "2ba9cc3836c937fe",
   "5e309e35a57a486d",
   "ea196ac39a585f91",
-  "a828fe881e216c46"
+  "a828fe881e216c46",
+  "2fc80589fd409c12"
  ],
  "queue": [
-  {
-   "id": "2fc80589fd409c12",
-   "feed": "Science Daily",
-   "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-   "blurb": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "41b5248342affc14",
    "feed": "Science Daily",
@@ -291,6 +283,6 @@
    "score": 6.0
   }
  ],
- "sent_count": 117,
+ "sent_count": 118,
  "refreshed": 1797778813.1410189
 }
