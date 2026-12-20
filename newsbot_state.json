@@ -115,18 +115,10 @@
   "ab9ae5118231fb1e",
   "2ba9cc3836c937fe",
   "5e309e35a57a486d",
-  "ea196ac39a585f91"
+  "ea196ac39a585f91",
+  "a828fe881e216c46"
  ],
  "queue": [
-  {
-   "id": "a828fe881e216c46",
-   "feed": "Science Daily",
-   "title": "Saturn’s icy moon may be making alien life easier to find",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-   "blurb": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "2fc80589fd409c12",
    "feed": "Science Daily",
@@ -288,8 +280,17 @@
    "blurb": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "1532c3452ffa1b6c",
+   "feed": "Science Daily",
+   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "blurb": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 116,
- "refreshed": 1797756944.898664
+ "sent_count": 117,
+ "refreshed": 1797778813.1410189
 }
