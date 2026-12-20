@@ -117,18 +117,10 @@
   "5e309e35a57a486d",
   "ea196ac39a585f91",
   "a828fe881e216c46",
-  "2fc80589fd409c12"
+  "2fc80589fd409c12",
+  "41b5248342affc14"
  ],
  "queue": [
-  {
-   "id": "41b5248342affc14",
-   "feed": "Science Daily",
-   "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-   "blurb": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "615ebd96dfc0f717",
    "feed": "Science Daily",
@@ -281,8 +273,26 @@
    "blurb": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "2e882446d967f372",
+   "feed": "Science Daily",
+   "title": "This australian frog has a hidden color-shifting superpower",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+   "blurb": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+   "positive": false,
+   "score": 6.0
+  },
+  {
+   "id": "6c0f5ffbbce0da8a",
+   "feed": "Science Daily",
+   "title": "Your voice may reveal how fast your brain and body are aging",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "blurb": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 118,
- "refreshed": 1797778813.1410189
+ "sent_count": 119,
+ "refreshed": 1797807563.582377
 }
