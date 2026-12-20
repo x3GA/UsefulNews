@@ -114,18 +114,10 @@
   "f20750b616429a72",
   "ab9ae5118231fb1e",
   "2ba9cc3836c937fe",
-  "5e309e35a57a486d"
+  "5e309e35a57a486d",
+  "ea196ac39a585f91"
  ],
  "queue": [
-  {
-   "id": "ea196ac39a585f91",
-   "feed": "Science Daily",
-   "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-   "blurb": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "a828fe881e216c46",
    "feed": "Science Daily",
@@ -287,8 +279,17 @@
    "blurb": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "4cd2acf01a124eb7",
+   "feed": "Science Daily",
+   "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+   "blurb": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 115,
- "refreshed": 1797720115.2823212
+ "sent_count": 116,
+ "refreshed": 1797756944.898664
 }
