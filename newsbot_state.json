@@ -119,18 +119,10 @@
   "a828fe881e216c46",
   "2fc80589fd409c12",
   "41b5248342affc14",
-  "615ebd96dfc0f717"
+  "615ebd96dfc0f717",
+  "9fba0a342f7a26d8"
  ],
  "queue": [
-  {
-   "id": "9fba0a342f7a26d8",
-   "feed": "Science Daily",
-   "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-   "blurb": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "5ce6b624df291c96",
    "feed": "Science Daily",
@@ -283,8 +275,26 @@
    "blurb": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "53219799b96bef9d",
+   "feed": "Science Daily",
+   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+   "blurb": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+   "positive": false,
+   "score": 8.0
+  },
+  {
+   "id": "92a15eaca05aa0cc",
+   "feed": "Science Daily",
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "blurb": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 120,
- "refreshed": 1797847102.5403178
+ "sent_count": 121,
+ "refreshed": 1797885604.9177508
 }
