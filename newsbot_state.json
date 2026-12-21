@@ -118,18 +118,10 @@
   "ea196ac39a585f91",
   "a828fe881e216c46",
   "2fc80589fd409c12",
-  "41b5248342affc14"
+  "41b5248342affc14",
+  "615ebd96dfc0f717"
  ],
  "queue": [
-  {
-   "id": "615ebd96dfc0f717",
-   "feed": "Science Daily",
-   "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-   "blurb": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "9fba0a342f7a26d8",
    "feed": "Science Daily",
@@ -293,6 +285,6 @@
    "score": 6.0
   }
  ],
- "sent_count": 119,
- "refreshed": 1797807563.582377
+ "sent_count": 120,
+ "refreshed": 1797847102.5403178
 }
