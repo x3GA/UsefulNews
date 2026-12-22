@@ -121,18 +121,10 @@
   "41b5248342affc14",
   "615ebd96dfc0f717",
   "9fba0a342f7a26d8",
-  "5ce6b624df291c96"
+  "5ce6b624df291c96",
+  "416c45f61a5225fd"
  ],
  "queue": [
-  {
-   "id": "416c45f61a5225fd",
-   "feed": "Science Daily",
-   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-   "blurb": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "4ab73114023f986a",
    "feed": "Science Daily",
@@ -294,8 +286,17 @@
    "blurb": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "518b52d197ee2da5",
+   "feed": "Science Daily",
+   "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "blurb": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 122,
- "refreshed": 1797932689.1511183
+ "sent_count": 123,
+ "refreshed": 1797964578.9170656
 }
