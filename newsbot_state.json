@@ -120,18 +120,10 @@
   "2fc80589fd409c12",
   "41b5248342affc14",
   "615ebd96dfc0f717",
-  "9fba0a342f7a26d8"
+  "9fba0a342f7a26d8",
+  "5ce6b624df291c96"
  ],
  "queue": [
-  {
-   "id": "5ce6b624df291c96",
-   "feed": "Science Daily",
-   "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-   "blurb": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "416c45f61a5225fd",
    "feed": "Science Daily",
@@ -293,8 +285,17 @@
    "blurb": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "ada98ff0ad61814f",
+   "feed": "Science Daily",
+   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+   "blurb": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 121,
- "refreshed": 1797885604.9177508
+ "sent_count": 122,
+ "refreshed": 1797932689.1511183
 }
