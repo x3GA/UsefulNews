@@ -123,18 +123,10 @@
   "9fba0a342f7a26d8",
   "5ce6b624df291c96",
   "416c45f61a5225fd",
-  "4ab73114023f986a"
+  "4ab73114023f986a",
+  "c06be567955a4df9"
  ],
  "queue": [
-  {
-   "id": "c06be567955a4df9",
-   "feed": "Science Daily",
-   "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-   "blurb": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "b520a24ca34e9ae9",
    "feed": "Science Daily",
@@ -287,8 +279,26 @@
    "blurb": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "1a485c7564cc2967",
+   "feed": "Science Daily",
+   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "blurb": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "089e725800a59162",
+   "feed": "Science Daily",
+   "title": "This bacteria-powered computer gets more powerful as it grows",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "blurb": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 124,
- "refreshed": 1797964578.9170656
+ "sent_count": 125,
+ "refreshed": 1798017993.5209103
 }
