@@ -122,18 +122,10 @@
   "615ebd96dfc0f717",
   "9fba0a342f7a26d8",
   "5ce6b624df291c96",
-  "416c45f61a5225fd"
+  "416c45f61a5225fd",
+  "4ab73114023f986a"
  ],
  "queue": [
-  {
-   "id": "4ab73114023f986a",
-   "feed": "Science Daily",
-   "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-   "blurb": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "c06be567955a4df9",
    "feed": "Science Daily",
@@ -297,6 +289,6 @@
    "score": 7.0
   }
  ],
- "sent_count": 123,
+ "sent_count": 124,
  "refreshed": 1797964578.9170656
 }
