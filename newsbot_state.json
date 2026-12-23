@@ -125,18 +125,10 @@
   "416c45f61a5225fd",
   "4ab73114023f986a",
   "c06be567955a4df9",
-  "b520a24ca34e9ae9"
+  "b520a24ca34e9ae9",
+  "256b76e9a4fd5be5"
  ],
  "queue": [
-  {
-   "id": "256b76e9a4fd5be5",
-   "feed": "Science Daily",
-   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-   "blurb": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "3cc2202b044e2cea",
    "feed": "Science Daily",
@@ -300,6 +292,6 @@
    "score": 7.0
   }
  ],
- "sent_count": 126,
+ "sent_count": 127,
  "refreshed": 1798050656.8722026
 }
