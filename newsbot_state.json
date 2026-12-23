@@ -124,18 +124,10 @@
   "5ce6b624df291c96",
   "416c45f61a5225fd",
   "4ab73114023f986a",
-  "c06be567955a4df9"
+  "c06be567955a4df9",
+  "b520a24ca34e9ae9"
  ],
  "queue": [
-  {
-   "id": "b520a24ca34e9ae9",
-   "feed": "Science Daily",
-   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-   "blurb": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "256b76e9a4fd5be5",
    "feed": "Science Daily",
@@ -297,8 +289,17 @@
    "blurb": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "ff33cbc4fff1e8ac",
+   "feed": "Science Daily",
+   "title": "A bizarre contagious cancer is spreading from fish to fish",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "blurb": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 125,
- "refreshed": 1798017993.5209103
+ "sent_count": 126,
+ "refreshed": 1798050656.8722026
 }
