@@ -126,18 +126,10 @@
   "4ab73114023f986a",
   "c06be567955a4df9",
   "b520a24ca34e9ae9",
-  "256b76e9a4fd5be5"
+  "256b76e9a4fd5be5",
+  "3cc2202b044e2cea"
  ],
  "queue": [
-  {
-   "id": "3cc2202b044e2cea",
-   "feed": "Science Daily",
-   "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-   "blurb": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "4349a8f51f505cf2",
    "feed": "Science Daily",
@@ -290,8 +282,26 @@
    "blurb": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "56a29d05764b7815",
+   "feed": "Science Daily",
+   "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "blurb": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
+   "positive": false,
+   "score": 8.0
+  },
+  {
+   "id": "5b236d5999326827",
+   "feed": "Science Daily",
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "blurb": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 127,
- "refreshed": 1798050656.8722026
+ "sent_count": 128,
+ "refreshed": 1798105389.2639449
 }
