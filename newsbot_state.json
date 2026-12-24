@@ -127,18 +127,10 @@
   "c06be567955a4df9",
   "b520a24ca34e9ae9",
   "256b76e9a4fd5be5",
-  "3cc2202b044e2cea"
+  "3cc2202b044e2cea",
+  "4349a8f51f505cf2"
  ],
  "queue": [
-  {
-   "id": "4349a8f51f505cf2",
-   "feed": "Science Daily",
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "blurb": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive in nutrient-poor Arctic waters.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "fdf766723054a18e",
    "feed": "Science Daily",
@@ -300,8 +292,17 @@
    "blurb": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "eb90202683fea7fe",
+   "feed": "Science Daily",
+   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+   "blurb": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 128,
- "refreshed": 1798105389.2639449
+ "sent_count": 129,
+ "refreshed": 1798135777.1907005
 }
