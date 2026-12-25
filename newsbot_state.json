@@ -131,18 +131,10 @@
   "4349a8f51f505cf2",
   "fdf766723054a18e",
   "a04ae13b838eae03",
-  "ae2ead4d76a30dd0"
+  "ae2ead4d76a30dd0",
+  "b3c539a98946a23f"
  ],
  "queue": [
-  {
-   "id": "b3c539a98946a23f",
-   "feed": "Science Daily",
-   "title": "Diamonds aren’t forever at eight times the speed of sound",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-   "blurb": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "78760fa9c9f9e38c",
    "feed": "Science Daily",
@@ -306,6 +298,6 @@
    "score": 7.0
   }
  ],
- "sent_count": 132,
+ "sent_count": 133,
  "refreshed": 1798222253.1373706
 }
