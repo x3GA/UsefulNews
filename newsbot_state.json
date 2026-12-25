@@ -130,18 +130,10 @@
   "3cc2202b044e2cea",
   "4349a8f51f505cf2",
   "fdf766723054a18e",
-  "a04ae13b838eae03"
+  "a04ae13b838eae03",
+  "ae2ead4d76a30dd0"
  ],
  "queue": [
-  {
-   "id": "ae2ead4d76a30dd0",
-   "feed": "Science Daily",
-   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "blurb": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "b3c539a98946a23f",
    "feed": "Science Daily",
@@ -303,8 +295,17 @@
    "blurb": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "7455d222ae929d53",
+   "feed": "MIT Technology Review",
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "blurb": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 131,
- "refreshed": 1798191908.2613604
+ "sent_count": 132,
+ "refreshed": 1798222253.1373706
 }
