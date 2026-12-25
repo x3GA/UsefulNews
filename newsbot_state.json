@@ -129,18 +129,10 @@
   "256b76e9a4fd5be5",
   "3cc2202b044e2cea",
   "4349a8f51f505cf2",
-  "fdf766723054a18e"
+  "fdf766723054a18e",
+  "a04ae13b838eae03"
  ],
  "queue": [
-  {
-   "id": "a04ae13b838eae03",
-   "feed": "Science Daily",
-   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-   "blurb": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "ae2ead4d76a30dd0",
    "feed": "Science Daily",
@@ -293,8 +285,26 @@
    "blurb": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "77f6f16cf7b2f83e",
+   "feed": "Science Daily",
+   "title": "Scientists discover a better way to make materials glow in the dark",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+   "blurb": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+   "positive": false,
+   "score": 8.0
+  },
+  {
+   "id": "1c40985d0542a951",
+   "feed": "Science Daily",
+   "title": "Scientists discover a hidden weakness in “forever chemicals”",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+   "blurb": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 130,
- "refreshed": 1798135777.1907005
+ "sent_count": 131,
+ "refreshed": 1798191908.2613604
 }
