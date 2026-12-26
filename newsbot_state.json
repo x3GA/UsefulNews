@@ -133,18 +133,10 @@
   "a04ae13b838eae03",
   "ae2ead4d76a30dd0",
   "b3c539a98946a23f",
-  "78760fa9c9f9e38c"
+  "78760fa9c9f9e38c",
+  "4cd2acf01a124eb7"
  ],
  "queue": [
-  {
-   "id": "4cd2acf01a124eb7",
-   "feed": "Science Daily",
-   "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-   "blurb": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "1532c3452ffa1b6c",
    "feed": "Science Daily",
@@ -306,8 +298,17 @@
    "blurb": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "fce454b5ac9cf0af",
+   "feed": "Science Daily",
+   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+   "blurb": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 134,
- "refreshed": 1798276692.1381245
+ "sent_count": 135,
+ "refreshed": 1798305160.035296
 }
