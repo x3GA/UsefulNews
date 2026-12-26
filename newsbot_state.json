@@ -134,18 +134,10 @@
   "ae2ead4d76a30dd0",
   "b3c539a98946a23f",
   "78760fa9c9f9e38c",
-  "4cd2acf01a124eb7"
+  "4cd2acf01a124eb7",
+  "1532c3452ffa1b6c"
  ],
  "queue": [
-  {
-   "id": "1532c3452ffa1b6c",
-   "feed": "Science Daily",
-   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-   "blurb": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "2e882446d967f372",
    "feed": "Science Daily",
@@ -307,8 +299,17 @@
    "blurb": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "2cecd07f7aafc036",
+   "feed": "Science Daily",
+   "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "blurb": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 135,
- "refreshed": 1798305160.035296
+ "sent_count": 136,
+ "refreshed": 1798327015.4340537
 }
