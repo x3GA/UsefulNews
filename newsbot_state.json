@@ -136,18 +136,10 @@
   "78760fa9c9f9e38c",
   "4cd2acf01a124eb7",
   "1532c3452ffa1b6c",
-  "2e882446d967f372"
+  "2e882446d967f372",
+  "6c0f5ffbbce0da8a"
  ],
  "queue": [
-  {
-   "id": "6c0f5ffbbce0da8a",
-   "feed": "Science Daily",
-   "title": "Your voice may reveal how fast your brain and body are aging",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-   "blurb": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "53219799b96bef9d",
    "feed": "Science Daily",
@@ -309,8 +301,17 @@
    "blurb": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "51b592e73d1a0ae4",
+   "feed": "Science Daily",
+   "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+   "blurb": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 137,
- "refreshed": 1798364617.5046551
+ "sent_count": 138,
+ "refreshed": 1798393260.5618627
 }
