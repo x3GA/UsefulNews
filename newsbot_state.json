@@ -137,18 +137,10 @@
   "4cd2acf01a124eb7",
   "1532c3452ffa1b6c",
   "2e882446d967f372",
-  "6c0f5ffbbce0da8a"
+  "6c0f5ffbbce0da8a",
+  "53219799b96bef9d"
  ],
  "queue": [
-  {
-   "id": "53219799b96bef9d",
-   "feed": "Science Daily",
-   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-   "blurb": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "92a15eaca05aa0cc",
    "feed": "Science Daily",
@@ -312,6 +304,6 @@
    "score": 7.0
   }
  ],
- "sent_count": 138,
+ "sent_count": 139,
  "refreshed": 1798393260.5618627
 }
