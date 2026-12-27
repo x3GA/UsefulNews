@@ -135,18 +135,10 @@
   "b3c539a98946a23f",
   "78760fa9c9f9e38c",
   "4cd2acf01a124eb7",
-  "1532c3452ffa1b6c"
+  "1532c3452ffa1b6c",
+  "2e882446d967f372"
  ],
  "queue": [
-  {
-   "id": "2e882446d967f372",
-   "feed": "Science Daily",
-   "title": "This australian frog has a hidden color-shifting superpower",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-   "blurb": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "6c0f5ffbbce0da8a",
    "feed": "Science Daily",
@@ -308,8 +300,17 @@
    "blurb": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "c17a49148f65acef",
+   "feed": "Science Daily",
+   "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "blurb": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 136,
- "refreshed": 1798327015.4340537
+ "sent_count": 137,
+ "refreshed": 1798364617.5046551
 }
