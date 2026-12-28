@@ -138,18 +138,10 @@
   "1532c3452ffa1b6c",
   "2e882446d967f372",
   "6c0f5ffbbce0da8a",
-  "53219799b96bef9d"
+  "53219799b96bef9d",
+  "92a15eaca05aa0cc"
  ],
  "queue": [
-  {
-   "id": "92a15eaca05aa0cc",
-   "feed": "Science Daily",
-   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "blurb": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "ada98ff0ad61814f",
    "feed": "Science Daily",
@@ -302,8 +294,26 @@
    "blurb": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "60a6087441d601a3",
+   "feed": "Science Daily",
+   "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+   "blurb": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
+   "positive": false,
+   "score": 6.0
+  },
+  {
+   "id": "45510f9293029d43",
+   "feed": "Spectrum",
+   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+   "link": "https://spectrum.ieee.org/chinese-memory-industry",
+   "blurb": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of global DRAM revenue, according to Counterpoint Research . And it’s not just DRAM. Wuhan-based Yangtze Mem",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 139,
- "refreshed": 1798393260.5618627
+ "sent_count": 140,
+ "refreshed": 1798454549.201521
 }
