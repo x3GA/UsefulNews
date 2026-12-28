@@ -139,18 +139,10 @@
   "2e882446d967f372",
   "6c0f5ffbbce0da8a",
   "53219799b96bef9d",
-  "92a15eaca05aa0cc"
+  "92a15eaca05aa0cc",
+  "ada98ff0ad61814f"
  ],
  "queue": [
-  {
-   "id": "ada98ff0ad61814f",
-   "feed": "Science Daily",
-   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-   "blurb": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "518b52d197ee2da5",
    "feed": "Science Daily",
@@ -312,8 +304,17 @@
    "blurb": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of global DRAM revenue, according to Counterpoint Research . And it’s not just DRAM. Wuhan-based Yangtze Mem",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "ee7c27b3d6a397b9",
+   "feed": "Science Daily",
+   "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "blurb": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 140,
- "refreshed": 1798454549.201521
+ "sent_count": 141,
+ "refreshed": 1798494781.4029038
 }
