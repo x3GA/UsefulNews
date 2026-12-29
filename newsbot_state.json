@@ -141,18 +141,10 @@
   "53219799b96bef9d",
   "92a15eaca05aa0cc",
   "ada98ff0ad61814f",
-  "518b52d197ee2da5"
+  "518b52d197ee2da5",
+  "1a485c7564cc2967"
  ],
  "queue": [
-  {
-   "id": "1a485c7564cc2967",
-   "feed": "Science Daily",
-   "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-   "blurb": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "089e725800a59162",
    "feed": "Science Daily",
@@ -314,8 +306,17 @@
    "blurb": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organ",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "2f36694fd876774a",
+   "feed": "Science Daily",
+   "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "blurb": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+   "positive": false,
+   "score": 7.0
   }
  ],
- "sent_count": 142,
- "refreshed": 1798539545.9462864
+ "sent_count": 143,
+ "refreshed": 1798572554.7299683
 }
