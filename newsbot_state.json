@@ -140,18 +140,10 @@
   "6c0f5ffbbce0da8a",
   "53219799b96bef9d",
   "92a15eaca05aa0cc",
-  "ada98ff0ad61814f"
+  "ada98ff0ad61814f",
+  "518b52d197ee2da5"
  ],
  "queue": [
-  {
-   "id": "518b52d197ee2da5",
-   "feed": "Science Daily",
-   "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-   "blurb": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "1a485c7564cc2967",
    "feed": "Science Daily",
@@ -313,8 +305,17 @@
    "blurb": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "28ca923624da6ee2",
+   "feed": "Spectrum",
+   "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+   "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+   "blurb": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast . They have grown from receiving the organ",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 141,
- "refreshed": 1798494781.4029038
+ "sent_count": 142,
+ "refreshed": 1798539545.9462864
 }
