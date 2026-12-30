@@ -144,18 +144,10 @@
   "518b52d197ee2da5",
   "1a485c7564cc2967",
   "089e725800a59162",
-  "ff33cbc4fff1e8ac"
+  "ff33cbc4fff1e8ac",
+  "56a29d05764b7815"
  ],
  "queue": [
-  {
-   "id": "56a29d05764b7815",
-   "feed": "Science Daily",
-   "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-   "blurb": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "5b236d5999326827",
    "feed": "Science Daily",
@@ -317,8 +309,17 @@
    "blurb": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "78c46261642b46d7",
+   "feed": "MIT Technology Review",
+   "title": "Job titles of the future: Neural implant trainer",
+   "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "blurb": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+   "positive": false,
+   "score": 8.0
   }
  ],
- "sent_count": 145,
- "refreshed": 1798625436.7662218
+ "sent_count": 146,
+ "refreshed": 1798673169.752147
 }
