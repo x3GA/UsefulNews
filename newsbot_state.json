@@ -143,18 +143,10 @@
   "ada98ff0ad61814f",
   "518b52d197ee2da5",
   "1a485c7564cc2967",
-  "089e725800a59162"
+  "089e725800a59162",
+  "ff33cbc4fff1e8ac"
  ],
  "queue": [
-  {
-   "id": "ff33cbc4fff1e8ac",
-   "feed": "Science Daily",
-   "title": "A bizarre contagious cancer is spreading from fish to fish",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-   "blurb": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "56a29d05764b7815",
    "feed": "Science Daily",
@@ -307,8 +299,26 @@
    "blurb": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "c4bed470bba48acc",
+   "feed": "Science Daily",
+   "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "blurb": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "2058b70319201dff",
+   "feed": "Science Daily",
+   "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+   "blurb": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 144,
- "refreshed": 1798572554.7299683
+ "sent_count": 145,
+ "refreshed": 1798625436.7662218
 }
