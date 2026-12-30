@@ -142,18 +142,10 @@
   "92a15eaca05aa0cc",
   "ada98ff0ad61814f",
   "518b52d197ee2da5",
-  "1a485c7564cc2967"
+  "1a485c7564cc2967",
+  "089e725800a59162"
  ],
  "queue": [
-  {
-   "id": "089e725800a59162",
-   "feed": "Science Daily",
-   "title": "This bacteria-powered computer gets more powerful as it grows",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-   "blurb": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "ff33cbc4fff1e8ac",
    "feed": "Science Daily",
@@ -317,6 +309,6 @@
    "score": 7.0
   }
  ],
- "sent_count": 143,
+ "sent_count": 144,
  "refreshed": 1798572554.7299683
 }
