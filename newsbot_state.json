@@ -147,18 +147,10 @@
   "ff33cbc4fff1e8ac",
   "56a29d05764b7815",
   "5b236d5999326827",
-  "eb90202683fea7fe"
+  "eb90202683fea7fe",
+  "77f6f16cf7b2f83e"
  ],
  "queue": [
-  {
-   "id": "77f6f16cf7b2f83e",
-   "feed": "Science Daily",
-   "title": "Scientists discover a better way to make materials glow in the dark",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-   "blurb": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "1c40985d0542a951",
    "feed": "Science Daily",
@@ -302,8 +294,35 @@
    "blurb": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
    "positive": false,
    "score": 8.0
+  },
+  {
+   "id": "17b1e1f185cdcb7e",
+   "feed": "Science Daily",
+   "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+   "blurb": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "96b73c2568f6da99",
+   "feed": "Science Daily",
+   "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+   "blurb": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "bc0f1d507b427493",
+   "feed": "Reasons to be Cheerful",
+   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+   "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+   "blurb": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, though. “Today, traffic feels more considerate, and drivers seem to have... The post How Bogotá Took Back Its Streets With Paint and Plants appeared first on Reasons to be Cheerful .",
+   "positive": true,
+   "score": 6.0
   }
  ],
- "sent_count": 148,
- "refreshed": 1798711288.2276561
+ "sent_count": 149,
+ "refreshed": 1798744885.3992944
 }
