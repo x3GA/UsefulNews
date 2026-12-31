@@ -145,18 +145,10 @@
   "1a485c7564cc2967",
   "089e725800a59162",
   "ff33cbc4fff1e8ac",
-  "56a29d05764b7815"
+  "56a29d05764b7815",
+  "5b236d5999326827"
  ],
  "queue": [
-  {
-   "id": "5b236d5999326827",
-   "feed": "Science Daily",
-   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-   "blurb": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-   "positive": false,
-   "score": 6.0
-  },
   {
    "id": "eb90202683fea7fe",
    "feed": "Science Daily",
@@ -320,6 +312,6 @@
    "score": 8.0
   }
  ],
- "sent_count": 146,
+ "sent_count": 147,
  "refreshed": 1798673169.752147
 }
