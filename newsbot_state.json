@@ -146,18 +146,10 @@
   "089e725800a59162",
   "ff33cbc4fff1e8ac",
   "56a29d05764b7815",
-  "5b236d5999326827"
+  "5b236d5999326827",
+  "eb90202683fea7fe"
  ],
  "queue": [
-  {
-   "id": "eb90202683fea7fe",
-   "feed": "Science Daily",
-   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-   "blurb": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "77f6f16cf7b2f83e",
    "feed": "Science Daily",
@@ -312,6 +304,6 @@
    "score": 8.0
   }
  ],
- "sent_count": 147,
- "refreshed": 1798673169.752147
+ "sent_count": 148,
+ "refreshed": 1798711288.2276561
 }
