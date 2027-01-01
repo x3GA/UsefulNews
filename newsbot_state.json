@@ -149,18 +149,10 @@
   "5b236d5999326827",
   "eb90202683fea7fe",
   "77f6f16cf7b2f83e",
-  "bc0f1d507b427493"
+  "bc0f1d507b427493",
+  "1c40985d0542a951"
  ],
  "queue": [
-  {
-   "id": "1c40985d0542a951",
-   "feed": "Science Daily",
-   "title": "Scientists discover a hidden weakness in “forever chemicals”",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-   "blurb": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "7455d222ae929d53",
    "feed": "MIT Technology Review",
@@ -313,8 +305,17 @@
    "blurb": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
    "positive": false,
    "score": 7.0
+  },
+  {
+   "id": "2d6b881f8a17e957",
+   "feed": "MIT Technology Review",
+   "title": "This invisible light could make indoor air safer",
+   "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "blurb": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 150,
- "refreshed": 1798744885.3992944
+ "sent_count": 151,
+ "refreshed": 1798799550.6482008
 }
