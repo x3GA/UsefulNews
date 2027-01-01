@@ -148,7 +148,8 @@
   "56a29d05764b7815",
   "5b236d5999326827",
   "eb90202683fea7fe",
-  "77f6f16cf7b2f83e"
+  "77f6f16cf7b2f83e",
+  "bc0f1d507b427493"
  ],
  "queue": [
   {
@@ -312,17 +313,8 @@
    "blurb": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
    "positive": false,
    "score": 7.0
-  },
-  {
-   "id": "bc0f1d507b427493",
-   "feed": "Reasons to be Cheerful",
-   "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-   "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-   "blurb": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, though. “Today, traffic feels more considerate, and drivers seem to have... The post How Bogotá Took Back Its Streets With Paint and Plants appeared first on Reasons to be Cheerful .",
-   "positive": true,
-   "score": 6.0
   }
  ],
- "sent_count": 149,
+ "sent_count": 150,
  "refreshed": 1798744885.3992944
 }
