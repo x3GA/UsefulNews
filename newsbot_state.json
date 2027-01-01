@@ -150,18 +150,10 @@
   "eb90202683fea7fe",
   "77f6f16cf7b2f83e",
   "bc0f1d507b427493",
-  "1c40985d0542a951"
+  "1c40985d0542a951",
+  "7455d222ae929d53"
  ],
  "queue": [
-  {
-   "id": "7455d222ae929d53",
-   "feed": "MIT Technology Review",
-   "title": "Tiny trackers are unlocking the lives of insects",
-   "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-   "blurb": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "f3ffe535757b3d07",
    "feed": "Science Daily",
@@ -314,8 +306,26 @@
    "blurb": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "ee544ee98e61d0f2",
+   "feed": "Science Daily",
+   "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "blurb": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+   "positive": false,
+   "score": 7.0
+  },
+  {
+   "id": "5e8123047fa48e3c",
+   "feed": "Spectrum",
+   "title": "Why Tonga Is Betting on Underwater Volcano Power",
+   "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "blurb": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an unders",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 151,
- "refreshed": 1798799550.6482008
+ "sent_count": 152,
+ "refreshed": 1798831124.2086563
 }
