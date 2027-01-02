@@ -151,18 +151,10 @@
   "77f6f16cf7b2f83e",
   "bc0f1d507b427493",
   "1c40985d0542a951",
-  "7455d222ae929d53"
+  "7455d222ae929d53",
+  "f3ffe535757b3d07"
  ],
  "queue": [
-  {
-   "id": "f3ffe535757b3d07",
-   "feed": "Science Daily",
-   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-   "blurb": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "552ab63d30ccd95f",
    "feed": "Science Daily",
@@ -326,6 +318,6 @@
    "score": 6.0
   }
  ],
- "sent_count": 152,
+ "sent_count": 153,
  "refreshed": 1798831124.2086563
 }
