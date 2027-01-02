@@ -153,18 +153,10 @@
   "1c40985d0542a951",
   "7455d222ae929d53",
   "f3ffe535757b3d07",
-  "552ab63d30ccd95f"
+  "552ab63d30ccd95f",
+  "fce454b5ac9cf0af"
  ],
  "queue": [
-  {
-   "id": "fce454b5ac9cf0af",
-   "feed": "Science Daily",
-   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-   "blurb": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
-   "positive": false,
-   "score": 8.0
-  },
   {
    "id": "2cecd07f7aafc036",
    "feed": "Science Daily",
@@ -317,8 +309,17 @@
    "blurb": "Nivatha Balendra was only 17 in 2013, when a train carrying crude oil derailed in Lac-Mégantic, Quebec. Less than 160 miles from her home in Montreal, the crash killed 47 people and spilled millions of liters of oil into the town and waterways. Though still in high school, Balendra started... The post Today’s Cooking Oil Could Become Tomorrow’s Soap appeared first on Reasons to be Cheerful .",
    "positive": true,
    "score": 6.0
+  },
+  {
+   "id": "a0fe682f2f985e80",
+   "feed": "Science Daily",
+   "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+   "blurb": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly invisible particles could permeate entire marine food chains, with consequences that remain largely unknown.",
+   "positive": false,
+   "score": 6.0
   }
  ],
- "sent_count": 154,
- "refreshed": 1798883327.5380425
+ "sent_count": 155,
+ "refreshed": 1798911987.70045
 }
