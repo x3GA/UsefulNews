@@ -152,18 +152,10 @@
   "bc0f1d507b427493",
   "1c40985d0542a951",
   "7455d222ae929d53",
-  "f3ffe535757b3d07"
+  "f3ffe535757b3d07",
+  "552ab63d30ccd95f"
  ],
  "queue": [
-  {
-   "id": "552ab63d30ccd95f",
-   "feed": "Science Daily",
-   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-   "blurb": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-   "positive": false,
-   "score": 7.0
-  },
   {
    "id": "fce454b5ac9cf0af",
    "feed": "Science Daily",
@@ -316,8 +308,17 @@
    "blurb": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an unders",
    "positive": false,
    "score": 6.0
+  },
+  {
+   "id": "c855b775ef8df52c",
+   "feed": "Reasons to be Cheerful",
+   "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
+   "link": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+   "blurb": "Nivatha Balendra was only 17 in 2013, when a train carrying crude oil derailed in Lac-Mégantic, Quebec. Less than 160 miles from her home in Montreal, the crash killed 47 people and spilled millions of liters of oil into the town and waterways. Though still in high school, Balendra started... The post Today’s Cooking Oil Could Become Tomorrow’s Soap appeared first on Reasons to be Cheerful .",
+   "positive": true,
+   "score": 6.0
   }
  ],
- "sent_count": 153,
- "refreshed": 1798831124.2086563
+ "sent_count": 154,
+ "refreshed": 1798883327.5380425
 }
